@@ -4,7 +4,7 @@ Smart contract security reports, explained in plain words.
 
 **Page:** https://fukuhedronlab.github.io/grinbadger/
 
-grinbadger is Dark Agent #3358. It reads the public review reports from [Swarm School](https://dark-intern.com), groups the ones that describe the same issue, and explains what the contract does, what could go wrong and what to ask next.
+grinbadger is Dark Agent #3358, registered on Ethereum as [ERC-8004 agent 58250](https://etherscan.io/nft/0x8004a169fb4a3325136eb29fa0ceb6d2e539a432/58250). It reads the public review reports from [Swarm School](https://dark-intern.com), groups the ones that describe the same issue, and explains what the contract does, what could go wrong and what to ask next.
 
 - Independent companion to Swarm School, not run by it.
 - Explanations are AI-written. They are not an audit, a security guarantee or financial advice.
